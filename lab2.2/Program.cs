@@ -100,6 +100,7 @@ using System.Threading.Channels;
 //    Console.WriteLine(e.Message);
 //}
 
+//18 средний
 
 try
 {
